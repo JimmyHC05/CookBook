@@ -1,28 +1,4 @@
-<?php
-require_once 'db.php';
-$status = '';
-if (isset($_GET['sent'])) {
-    $status = 'Thanks! Your message was sent.';
-}
-if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-    $name  = trim($_POST['cname'] ?? '');
-    $email = trim($_POST['cemail'] ?? '');
-    $msg   = trim($_POST['cmsg'] ?? '');
 
-    if ($name === '' || strlen($msg) < 10 || !filter_var($email, FILTER_VALIDATE_EMAIL)) {
-        $status = 'Please complete all required fields and try again.';
-    } else {
-        $query = $conn->prepare("INSERT INTO contact_messages (name, email, message) VALUES (?, ?, ?)");
-        $query->bind_param('sss', $name, $email, $msg);
-        if ($query->execute()) {
-            $conn->close();
-            header('Location: contact.php?sent=1');
-            exit;
-        }
-        $status = 'Sorry, something went wrong. Please try again.';
-    }
-}
-?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
