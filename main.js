@@ -30,7 +30,6 @@
   }
 
   /* 3. Form validation (every <form class="vform">) */
-  var FORM_ENDPOINT=''; /* paste the URL of the form backend connected to your database */
   function check(f){
     var msg=true;
     if(f.type==='radio'){
@@ -62,9 +61,16 @@
       radios.forEach(function(r){if(!seen[r.name]){seen[r.name]=1;if(!check(r))bad.push(r);}});
       var status=form.querySelector('.form-status');
       if(bad.length){bad[0].focus();if(status)status.textContent='';return;}
-      function done(){form.reset();if(status){status.textContent=form.dataset.success||'Thank you!';status.focus();}}
-      if(FORM_ENDPOINT){fetch(FORM_ENDPOINT,{method:'POST',body:new FormData(form)}).then(done).catch(function(){status.textContent='Something went wrong. Please try again.';});}
-      else done();
+      if(form.hasAttribute('data-native')){form.submit();return;} /* PHP page saves it to MySQL */
+      var url=form.dataset.endpoint;
+      function show(t){if(status){status.textContent=t;status.focus();}}
+      if(!url){form.reset();show(form.dataset.success||'Thank you!');return;}
+      fetch(url,{method:'POST',body:new FormData(form)})
+        .then(function(r){return r.json();})
+        .then(function(d){if(d.ok)form.reset();show(d.message);})
+        .catch(function(){show('Something went wrong. Please try again.');});
     });
   });
+  /* Move focus to a server-side status message (after the PHP redirect) */
+  document.querySelectorAll('.form-status').forEach(function(s){if(s.textContent.trim())s.focus();});
 })();
