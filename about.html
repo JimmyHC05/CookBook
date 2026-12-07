@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#31462f">
+  <title>About — Gathered Table</title>
+  <meta name="description" content="Gathered Table: generous, home-style Ecuadorian recipes from the coast, the Andes and the Amazon.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="index.html" aria-label="Gathered Table, home"><img src="images/logo.svg" alt="" width="36" height="36">Gathered Table</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
+    <nav class="nav-links" id="navLinks" aria-label="Main"><a href="recipes.html">Recipes</a><a href="about.html" aria-current="page">About</a><a href="submit.html">Share a recipe</a><a href="contact.html">Contact</a></nav>
+  </div>
+</header>
+<main>
+<div class="container"><div class="page-hero"><div class="eyebrow">About the author</div><h1>Hello, I’m Jimmy. Welcome to my table.</h1>
+<p>Being born and raised in Ecuador, sharing the recipes and traditional dishes I grew up enjoying has always been one of my biggest dreams. This is my way of bringing a piece of my culture, childhood, and Ecuadorian roots to others through food.</p></div>
+<div class="detail-img"><img src="images/about-jimmy.jpeg" alt="Jimmy cooking in a home kitchen" width="1200" height="600"></div>
+<div class="prose"><h2>Good food is generous, not fussy.</h2><p>Ecuador’s cooking is simple and deeply regional: seafood and plantain on the coast, potatoes and corn in the Andes, tropical fruit and fish from the Amazon. Gathered Table collects those dishes in clear steps for any home kitchen.</p></div>
+<div class="values"><div><h3>Cook with the season</h3><p>Let the market decide what’s for dinner.</p></div><div><h3>Taste as you go</h3><p>A recipe is a map, not a rule.</p></div><div><h3>Make room at the table</h3><p>Food tastes better shared.</p></div><div><h3>Honor the cooks before us</h3><p>Every dish here comes from someone’s kitchen.</p></div></div>
+<div class="prose" style="margin-bottom:48px"><h2>Three regions, one table</h2><p><strong>Costa (coast):</strong> ceviche, encebollado, bolón and seco. <strong>Sierra (Andes):</strong> locro, llapingachos, hornado and humitas. <strong>Oriente (Amazon):</strong> river fish and tropical fruit cooked in leaves.</p><a class="btn btn-primary" href="recipes.html">Explore the recipes</a></div></div>
+<section class="newsletter">
+  <div class="container newsletter-inner">
+    <div><div class="eyebrow">From the kitchen</div><h2>A delicious note, every other Sunday.</h2><p>One Ecuadorian recipe, one story, and a few pantry tips.</p></div>
+    <form class="signup vform" data-success="Thanks for signing up! Check your inbox soon.">
+      <label class="sr" for="nl-email" style="position:absolute;left:-999px">Your email address</label>
+      <input id="nl-email" name="email" type="email" placeholder="Your email address" autocomplete="email" required aria-describedby="nl-email-err">
+      <button type="submit">Get the note</button>
+      <p class="err" id="nl-email-err" role="alert"></p>
+      <p class="form-status" role="status" tabindex="-1"></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="container footer-grid">
+    <div><h3>Gathered Table</h3><p>Ecuadorian recipes for the people who make your table feel like home.</p></div>
+    <div><h4>Explore</h4><a href="recipes.html">Recipes</a><a href="about.html">About</a><a href="submit.html">Share a recipe</a><a href="contact.html">Contact</a></div>
+    <div><h4>Follow</h4><a href="https://instagram.com">Instagram</a><a href="https://pinterest.com">Pinterest</a></div>
+    <div><h4>From the kitchen</h4><p>“Cook with the season. Serve with generosity.”</p></div>
+  </div>
+  <div class="container footer-bottom">© 2026 Gathered Table. Built as a static HTML/CSS/JS school project.</div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

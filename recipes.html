@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#31462f">
+  <title>Recipes — Gathered Table</title>
+  <meta name="description" content="Gathered Table: generous, home-style Ecuadorian recipes from the coast, the Andes and the Amazon.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="index.html" aria-label="Gathered Table, home"><img src="images/logo.svg" alt="" width="36" height="36">Gathered Table</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
+    <nav class="nav-links" id="navLinks" aria-label="Main"><a href="recipes.html" aria-current="page">Recipes</a><a href="about.html">About</a><a href="submit.html">Share a recipe</a><a href="contact.html">Contact</a></nav>
+  </div>
+</header>
+<main>
+<section class="container index-hero"><div><div class="eyebrow">Recipe index</div><h1>What are you hungry for?</h1>
+<p>Browse Ecuadorian recipes by course, region or diet, or search for an ingredient like plantain, yuca or achiote.</p></div>
+<div class="index-image"><img src="images/market.jpg" alt="Fresh produce at an Ecuadorian market" fetchpriority="high" width="1000" height="560"></div></section>
+<section class="container">
+  <div class="filters" role="group" aria-label="Filter recipes"><button class="filter active" type="button" data-tag="all" aria-pressed="true">All recipes</button><button class="filter" type="button" data-tag="soups" aria-pressed="false">Soups</button><button class="filter" type="button" data-tag="mains" aria-pressed="false">Mains</button><button class="filter" type="button" data-tag="snacks" aria-pressed="false">Snacks</button><button class="filter" type="button" data-tag="breakfast" aria-pressed="false">Breakfast</button><button class="filter" type="button" data-tag="sweets" aria-pressed="false">Sweet</button><button class="filter" type="button" data-tag="vegetarian" aria-pressed="false">Vegetarian</button><button class="filter" type="button" data-tag="coast" aria-pressed="false">Coast</button><button class="filter" type="button" data-tag="andes" aria-pressed="false">Andes</button><input class="search" id="searchBox" type="search" placeholder="Search recipes..." aria-label="Search recipes"></div>
+  <div class="results-head"><div class="eyebrow">Made for your table</div><h2 id="count">12 recipes</h2><p class="results-note" id="resultsNote" aria-live="polite">Showing all recipes</p></div>
+  <div class="recipe-grid index-grid" id="recipeGrid"><article class="card recipe-card" data-tags="soups coast"><a href="encebollado-de-albacora.html" style="display:block"><div class="card-img"><img src="images/encebollado.jpeg" alt="Bowl of encebollado with pickled onion" loading="lazy" decoding="async" width="800" height="533"></div>
+<div class="card-body"><div class="eyebrow">Soup · Coast</div><h3>Encebollado de Albacora</h3><p>Ecuador’s national dish: tuna, yuca and pickled onion in a bright broth.</p><div class="meta"><span>Easy</span><span>1 hr</span></div></div></a></article>
+<article class="card recipe-card" data-tags="seafood coast quick"><a href="ceviche-de-camaron.html" style="display:block"><div class="card-img"><img src="images/ceviche.jpeg" alt="Shrimp ceviche in a bowl" loading="lazy" decoding="async" width="800" height="533"></div>
+<div class="card-body"><div class="eyebrow">Seafood · Coast</div><h3>Ceviche de Camarón</h3><p>Shrimp cured in citrus with tomato, onion and cilantro.</p><div class="meta"><span>Easy</span><span>30 min</span></div></div></a></article>
+<article class="card recipe-card" data-tags="soups andes vegetarian"><a href="locro-de-papa.html" style="display:block"><div class="card-img"><img src="images/locro.jpeg" alt="Locro de papa with avocado" loading="lazy" decoding="async" width="800" height="533"></div>
+<div class="card-body"><div class="eyebrow">Soup · Andes</div><h3>Locro de Papa</h3><p>Creamy potato soup topped with avocado and queso fresco.</p><div class="meta"><span>Easy</span><span>50 min</span></div></div></a></article>
+<article class="card recipe-card" data-tags="mains andes vegetarian"><a href="llapingachos.html" style="display:block"><div class="card-img"><img src="images/llapingachos.jpeg" alt="Plate of llapingachos" loading="lazy" decoding="async" width="800" height="533"></div>
+<div class="card-body"><div class="eyebrow">Main · Andes</div><h3>Llapingachos</h3><p>Crisp cheese-stuffed potato patties with peanut sauce.</p><div class="meta"><span>Medium</span><span>1 hr</span></div></div></a></article>
+<article class="card recipe-card" data-tags="mains andes"><a href="hornado.html" style="display:block"><div class="card-img"><img src="images/hornado.jpeg" alt="Roast pork hornado plate" loading="lazy" decoding="async" width="800" height="533"></div>
+<div class="card-body"><div class="eyebrow">Main · Andes</div><h3>Hornado</h3><p>Slow-roasted pork with crackling, mote and curtido.</p><div class="meta"><span>Hard</span><span>4 hr</span></div></div></a></article>
+<article class="card recipe-card" data-tags="snacks andes vegetarian"><a href="humitas.html" style="display:block"><div class="card-img"><img src="images/humitas.jpeg" alt="Steamed humitas in husks" loading="lazy" decoding="async" width="800" height="533"></div>
+<div class="card-body"><div class="eyebrow">Snack · Andes</div><h3>Humitas</h3><p>Fresh corn and cheese steamed in their own husks.</p><div class="meta"><span>Medium</span><span>1 hr 15 min</span></div></div></a></article>
+<article class="card recipe-card" data-tags="snacks andes"><a href="empanadas-de-viento.html" style="display:block"><div class="card-img"><img src="images/empanadas.jpeg" alt="Golden empanadas de viento" loading="lazy" decoding="async" width="800" height="533"></div>
+<div class="card-body"><div class="eyebrow">Snack · Andes</div><h3>Empanadas de Viento</h3><p>Puffy fried cheese empanadas dusted with sugar.</p><div class="meta"><span>Medium</span><span>45 min</span></div></div></a></article>
+<article class="card recipe-card" data-tags="breakfast coast vegetarian quick"><a href="bolon-de-verde.html" style="display:block"><div class="card-img"><img src="images/bolon.jpeg" alt="Fried bolón de verde" loading="lazy" decoding="async" width="800" height="533"></div>
+<div class="card-body"><div class="eyebrow">Breakfast · Coast</div><h3>Bolón de Verde</h3><p>Mashed green plantain stuffed with cheese, fried until golden.</p><div class="meta"><span>Easy</span><span>25 min</span></div></div></a></article>
+<article class="card recipe-card" data-tags="mains coast"><a href="seco-de-pollo.html" style="display:block"><div class="card-img"><img src="images/seco-pollo.jpeg" alt="Seco de pollo with rice" loading="lazy" decoding="async" width="800" height="533"></div>
+<div class="card-body"><div class="eyebrow">Main · Coast</div><h3>Seco de Pollo</h3><p>Chicken braised with cilantro, naranjilla and beer, over rice.</p><div class="meta"><span>Medium</span><span>1 hr 10 min</span></div></div></a></article>
+<article class="card recipe-card" data-tags="breakfast coast vegetarian quick"><a href="tigrillo.html" style="display:block"><div class="card-img"><img src="images/tigrillo.jpeg" alt="Plate of tigrillo" loading="lazy" decoding="async" width="800" height="533"></div>
+<div class="card-body"><div class="eyebrow">Breakfast · Coast</div><h3>Tigrillo</h3><p>Plantain mashed with egg and cheese, a Loja favorite.</p><div class="meta"><span>Easy</span><span>25 min</span></div></div></a></article>
+<article class="card recipe-card" data-tags="sweets andes"><a href="quimbolitos.html" style="display:block"><div class="card-img"><img src="images/quimbolito.jpeg" alt="Quimbolito cake" loading="lazy" decoding="async" width="800" height="533"></div>
+<div class="card-body"><div class="eyebrow">Sweet · Andes</div><h3>Quimbolitos</h3><p>Tender steamed cornmeal cakes with raisins in achira leaves.</p><div class="meta"><span>Medium</span><span>1 hr 30 min</span></div></div></a></article>
+<article class="card recipe-card" data-tags="sweets andes vegetarian"><a href="colada-morada.html" style="display:block"><div class="card-img"><img src="images/colada-morada.jpeg" alt="Mug of colada morada" loading="lazy" decoding="async" width="800" height="533"></div>
+<div class="card-body"><div class="eyebrow">Sweet · Andes</div><h3>Colada Morada</h3><p>Spiced purple corn drink with fruit, for Día de Difuntos.</p><div class="meta"><span>Medium</span><span>1 hr</span></div></div></a></article>
+</div>
+  <section class="pantry"><div class="pantry-image"><img src="images/pantry.jpeg" alt="Ecuadorian pantry staples: achiote, plantains, corn and chiles" loading="lazy" decoding="async" width="1000" height="560"></div>
+  <div class="pantry-copy"><div class="eyebrow">Cook with what you have</div><h2>Know a family recipe we’re missing?</h2><p>Send us your favorite Ecuadorian dish or an idea for one you’d like to see.</p><a class="btn btn-primary" href="submit.html">Share a recipe</a></div></section>
+</section>
+<div style="height:48px"></div>
+<section class="newsletter">
+  <div class="container newsletter-inner">
+    <div><div class="eyebrow">From the kitchen</div><h2>A delicious note, every other Sunday.</h2><p>One Ecuadorian recipe, one story, and a few pantry tips.</p></div>
+    <form class="signup vform" data-success="Thanks for signing up! Check your inbox soon.">
+      <label class="sr" for="nl-email" style="position:absolute;left:-999px">Your email address</label>
+      <input id="nl-email" name="email" type="email" placeholder="Your email address" autocomplete="email" required aria-describedby="nl-email-err">
+      <button type="submit">Get the note</button>
+      <p class="err" id="nl-email-err" role="alert"></p>
+      <p class="form-status" role="status" tabindex="-1"></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="container footer-grid">
+    <div><h3>Gathered Table</h3><p>Ecuadorian recipes for the people who make your table feel like home.</p></div>
+    <div><h4>Explore</h4><a href="recipes.html">Recipes</a><a href="about.html">About</a><a href="submit.html">Share a recipe</a><a href="contact.html">Contact</a></div>
+    <div><h4>Follow</h4><a href="https://instagram.com">Instagram</a><a href="https://pinterest.com">Pinterest</a></div>
+    <div><h4>From the kitchen</h4><p>“Cook with the season. Serve with generosity.”</p></div>
+  </div>
+  <div class="container footer-bottom">© 2026 Gathered Table. Built as a static HTML/CSS/JS school project.</div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
